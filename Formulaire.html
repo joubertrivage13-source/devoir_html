@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <form action="" method="post">
+   <style>
+     body{
+      font-family: 'Times New Roman', Times, serif;
+      background-color: rgb(247, 150, 5);
+      }
+
+
+    </style>
+
+   <h2>Bienvenue sur le formulaire</h2> <!--Groupe 1: Informations personnelles-->
+    <fieldset>
+      <legend> Information personnelles</legend>
+      <p>
+       <label for="civilite"> Civilite:</label>
+        <select id="civilite" name="civilite" required>
+         <option value="">--selectionnez--</option>
+         <option value="Homme"> Monsieur</option>
+         <option value="Femme"> Madame</option>
+        </select>
+     </p>
+
+       <p>
+        <label for="nom">Nom:</label>
+        <input type="text" id="nom"name="nom">
+     </p>
+
+       <p>
+       <label for="prenom">Prenom :</label>
+       <input type="text" id="prenom"name="prenom" >
+     </p>
+
+       <p>
+       <label for="date_naissance">Date de naissance :</label>
+       <input type="date" id="date_naissance"name="date_naissance" >
+     </p>
+
+    </fieldset>
+
+  
+    <fieldset><!--Groupe 2 : Coordonnnees-->
+      <legend> Coordonnnees</legend>
+       <p>
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+      </p>
+
+       <p>
+       <label for="telephone">Telephone :</label>
+       <input type="tel" id="telephone"name="telephone">
+     </p>
+
+       <p>
+        <label for="ville">Ville:</label>
+       <input type="text" id="Ville"name="Ville">
+       </p>
+
+      <p>
+       <label for="pays">Pays:</label>
+       <input type="texte" id="pays"name="pays" >
+     </p>
+   </fieldset>
+
+    <fieldset><!-- Groupe 3 : Formation-->
+      <legend>Formation</legend>
+      <p>
+       <label for="Formation">Formation:</label>
+        <select type="formation" id="formation">
+         <option value="formation">--Choisir une classe de formation--</option>
+          <option value="HTML/CSS"> HTml /Css</option>
+          <option value="Javascrip"> Javascrip</option>
+          <option value="React">React</option>
+         <option value="Pack complet"> Pack complet</option>
+       </select>
+
+      <p>
+        <label for="Niveau actuel">Niveau actuel</label>
+     </p>
+
+       <P>
+       <input type="checkbox" name="Debutant" id="Debutant">
+       <label for="Debutant">Debutant</label>
+     </P>
+
+       <p>
+       <input type="checkbox" name="intermediaire" id="intermediaire">
+       <label for="Intermerdiaire">Intermediaire</label>
+      </p>
+
+      <p>
+       <input type="checkbox" name="Avance" id="Avance">
+       <label for="Avance">Avance</label>
+     </p>
+
+
+      <p>
+       <label for="date_de_debut_souhaitee">Date de debut souhaitee :</label>
+       <input type="date" id="date_debut_souhaitee"name="Date de debut souhaitee">
+      </p>
+
+
+    
+     <p><label for="texte">votre motivation</label>
+        <textarea name="Message" id=" Message" placeholder="Precisez ce qui vous motive" rows="10" cols="">
+        </textarea>
+     </p>
+    </fieldset>
+
+
+    <fieldset>
+      <legend>Option</legend><!-- Groupe 4 : Option-->
+
+      <p>
+       <label for="Formation">Formation:</label>
+      <p>
+       <label for="Modalite">Modalite *:</label>
+      </p>
+
+      <P>
+       <input type="checkbox" name="Presentiel" id="Presentiel">
+       <label for="Presentiel">Presentiel</label>
+      </P>
+
+      <p>
+       <input type="checkbox" name="En ligne" id="En ligne">
+       <label for="En ligne">En ligne</label>
+     </p>
+
+      <p>
+       <input type="checkbox" name="Hybride" id="Hydride">
+       <label for="Hydride">Hydride</label>
+     </p>
+
+
+      <p>
+       <label for="Horaire preferee">Horaire preferee *:</label>
+      </p>
+
+      <P>
+        <input type="checkbox" name="Matin" id="Matin">
+       <label for="Matin">Matin</label>
+     </P>
+
+      <p>
+       <input type="checkbox" name="Apres-Midi" id="Apres-Midi">
+       <label for="Apres-Midi">Apres-Midi</label>
+     </p>
+
+      <p>
+       <input type="checkbox" name="Soir" id="Soir">
+       <label for="Soir">Soir</label>
+     </p>
+
+      <p>
+       <input type="checkbox" name="Recevoir la Newsletter" id="Recevoir la Newsletter">
+       <label for="Recevoir la Newsletter">Recevoir la Newsletter</label>
+     </p>
+    </fieldset>
+
+    
+    <fieldset>
+      <legend>Validation</legend><!-- Groupe 5: validation-->
+
+
+      <p>
+       <input type="checkbox" name="J'accepte les conditions generales" id="J'accepte les conditions generales">
+       <label for="J'accepte les conditions generales">J'accepte les conditions generales</label>
+      </p>
+
+      
+      <button type="submit">Valider Mon inscription</button>
+      <button type="submit">Effacer</button>
+   </fieldset>
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+ 
+
+
+
+
+
+  </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
